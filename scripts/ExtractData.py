@@ -2,8 +2,6 @@
 import requests
 import logging
 from requests.exceptions import HTTPError,Timeout,ConnectionError,RequestException
-import urllib3
-urllib3.disable_warnings()
 
 #configure Logging
 
